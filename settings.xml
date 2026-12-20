@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<settings xmlns="http://maven.apache.org/SETTINGS/1.2.0"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.2.0 https://maven.apache.org/xsd/settings-1.2.0.xsd">
+  <mirrors>
+    <mirror>
+      <id>aliyun-public</id>
+      <name>aliyun public</name>
+      <url>https://maven.aliyun.com/repository/public</url>
+      <mirrorOf>central</mirrorOf>
+    </mirror>
+  </mirrors>
+</settings>
+
+<!--
+使用方法：
+1. 把本文件复制到 C:\Users\24428\.m2\settings.xml
+2. 重启 IDEA，或 Maven 面板 → Reload All Maven Projects
+3. 依赖从阿里云拉，速度从"几分钟"变成"几秒"
+
+IDEA 内置 Maven 读取的是用户目录 ~/.m2/settings.xml，
+不是 IDEA 安装目录里的配置，注意别放错位置。
+-->
