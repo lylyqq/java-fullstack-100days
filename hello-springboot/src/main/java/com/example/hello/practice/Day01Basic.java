@@ -94,9 +94,9 @@ public class Day01Basic {
 
     static ArrayList<String> strFind(String[] arr) {
         ArrayList<String> nums = new ArrayList<>();
-        for (int i = 0; i < arr.length; i++) {
-            if(arr[i].contains("Java")){
-                nums.add(arr[i]);
+        for (String s : arr) {
+            if(s.contains("Java")){
+                nums.add(s);
             }
         }
         return nums;
